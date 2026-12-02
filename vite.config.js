@@ -5,7 +5,7 @@ import react from '@vitejs/plugin-react'
 //  URL pública del sitio. Cuando conectes kemetstudios.com,
 //  cambia SOLO esta línea: se actualizan metadatos, sitemap y robots.
 // ─────────────────────────────────────────────────────────────
-const SITE_URL = 'https://kemet-studio.netlify.app'
+const SITE_URL = 'https://kemetstudios.com'
 
 // Rutas que se publican en el sitemap
 const ROUTES = ['/', '/games', '/workshop', '/templates', '/portfolio', '/about', '/contact']

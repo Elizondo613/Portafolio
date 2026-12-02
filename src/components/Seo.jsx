@@ -40,7 +40,7 @@ const Seo = () => {
         const known = pathname in PAGE_KEYS;
         const key = known ? PAGE_KEYS[pathname] : 'notFound';
         const lang = i18n.language?.startsWith('en') ? 'en' : 'es';
-        const brand = 'Kemet Studio';
+        const brand = 'Kemet Studios';
         const title = key !== 'home'
             ? `${t(`Seo.pages.${key}.title`)} | ${brand}`
             : t('Seo.pages.home.title');

@@ -23,7 +23,7 @@ const Footer = () => {
                 <div className="container footer-content">
                     <div className="footer-info">
                         <Link to="/" className="logo-link">
-                            <img src={Logo} alt="Kemet Studio" className="logo-image-footer" />
+                            <img src={Logo} alt="Kemet Studios" className="logo-image-footer" />
                         </Link>
                         <p>{t('Footer.slogan')}</p>
                     </div>

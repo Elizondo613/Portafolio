@@ -93,7 +93,7 @@
     "About": {
         "about": "About me",
         "technology": "Technologies",
-        "description": "Game and full-stack developer with 5 years of experience and founder of Kemet Studio. I build web games, content for the Steam community (Wallpaper Engine backgrounds with an active, growing subscriber base) and custom software for real clients. I complement development with offensive security training, including Cisco's Ethical Hacker certification and CTF competitions, to build products that are both functional and secure.",
+        "description": "Game and full-stack developer with 5 years of experience and founder of Kemet Studios. I build web games, content for the Steam community (Wallpaper Engine backgrounds with an active, growing subscriber base) and custom software for real clients. I complement development with offensive security training, including Cisco's Ethical Hacker certification and CTF competitions, to build products that are both functional and secure.",
         "stats": {
             "years": "Years of experience",
             "projects": "Projects",
@@ -158,7 +158,7 @@
         "error": "Error sending message. Please try again.",
         "letsConnect": "Let's connect",
         "infoDesc": "Have a project in mind? Write to me.",
-        "whatsappMessage": "Hi Javier! I saw your Kemet Studio page and I'm interested in your work.",
+        "whatsappMessage": "Hi Javier! I saw your Kemet Studios page and I'm interested in your work.",
         "cta": {
             "title": "Message me on WhatsApp",
             "desc": "Have a project in mind? Let's talk directly, no forms or middlemen.",
@@ -255,16 +255,16 @@
     "Seo": {
         "pages": {
             "home": {
-                "title": "Kemet Studio | Indie games & full-stack development",
-                "description": "Kemet Studio: indie studio from Guatemala. Web games, Steam Workshop wallpapers and maps, premium templates and custom full-stack development."
+                "title": "Kemet Studios | Indie games & full-stack development",
+                "description": "Kemet Studios: indie studio from Guatemala. Web games, Steam Workshop wallpapers and maps, premium templates and custom full-stack development."
             },
             "games": {
                 "title": "Games",
-                "description": "Play Kemet Studio web games for free: Xibalba, Chess Civilizations, Pixel Farmer, Space Runner and more, made in Guatemala."
+                "description": "Play Kemet Studios web games for free: Xibalba, Chess Civilizations, Pixel Farmer, Space Runner and more, made in Guatemala."
             },
             "workshop": {
                 "title": "Steam Workshop",
-                "description": "Wallpaper Engine backgrounds, plus Counter-Strike 2 maps and mods made by Kemet Studio for the Steam community."
+                "description": "Wallpaper Engine backgrounds, plus Counter-Strike 2 maps and mods made by Kemet Studios for the Steam community."
             },
             "templates": {
                 "title": "Premium templates",
@@ -276,7 +276,7 @@
             },
             "about": {
                 "title": "About me",
-                "description": "Javier Elizondo, game and full-stack developer with 5 years of experience, founder of Kemet Studio and Cisco-certified in cybersecurity."
+                "description": "Javier Elizondo, game and full-stack developer with 5 years of experience, founder of Kemet Studios and Cisco-certified in cybersecurity."
             },
             "contact": {
                 "title": "Contact",
