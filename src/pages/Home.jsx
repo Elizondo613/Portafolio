@@ -82,7 +82,7 @@ const Home = () => {
 
                 <h1 className="home-title">
                     <span className="home-title-studio">Kemet</span>
-                    <span className="home-title-accent">Studio</span>
+                    <span className="home-title-accent">Studios</span>
                 </h1>
 
                 <p className="home-tagline">{t('home.tagline')}</p>

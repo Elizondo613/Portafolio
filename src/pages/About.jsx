@@ -51,7 +51,7 @@ const About = () => {
     const experience = [
         {
             role: t('About.experience.kemet.role'),
-            company: 'Kemet Studio',
+            company: 'Kemet Studios',
             period: t('About.experience.kemet.period'),
             desc: t('About.experience.kemet.desc'),
             tags: ['Phaser', 'JavaScript Canvas', 'React', 'Wallpaper Engine', 'Steam Workshop'],
