@@ -75,8 +75,9 @@
 }
 
 .logo-image-footer {
-    width: 100px;
-    height: 100px;
+    width: 130px;
+    height: 130px;
+    margin-bottom: 0.75rem;
     border-radius: 50%;
     object-fit: cover;
     border: 2px solid #fff;
@@ -155,6 +156,36 @@
     }
 
     .social-links {
+        justify-content: center;
+    }
+}
+/* ── Patrón de la portada (circuitos y runas) como fondo sutil ── */
+.footer::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: min(60%, 820px);
+    background: url('../assets/kemet-pattern.webp') right center / cover no-repeat;
+    opacity: 0.14;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 45%);
+    mask-image: linear-gradient(to right, transparent, #000 45%);
+    pointer-events: none;
+}
+
+.footer > .container {
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 768px) {
+    .footer::before {
+        width: 100%;
+        opacity: 0.08;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-info .logo-link {
         justify-content: center;
     }
 }

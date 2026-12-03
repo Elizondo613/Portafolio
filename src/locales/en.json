@@ -230,7 +230,7 @@
             },
             "nexus": {
                 "title": "Nexus Labs · Subject Monitoring",
-                "desc": "Lab dashboard with live biometric scans, neural analysis and genomic sequencing."
+                "desc": "Lab dashboard with a 3D biometric scan, neural activity, animated DNA and live vital signs."
             },
             "radio": {
                 "title": "R-17 Transceiver · Shelter 7",
@@ -239,6 +239,10 @@
             "orbita": {
                 "title": "Live ISS Orbit",
                 "desc": "View from the International Space Station with its real position, orbital track, moon phase and fun facts."
+            },
+            "sismos": {
+                "title": "Global Seismic Network",
+                "desc": "Seismic monitor with real USGS data: the last 24 h of earthquakes on a map, a 3D globe, a seismograph and your local station."
             }
         },
         "viewOnSteam": "View on Steam"
