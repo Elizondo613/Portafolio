@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from 'react-router-dom';
 import '../styles/Navbar.css';
-import Logo from '../assets/LogoKemet.jpg';
+import Logo from '../assets/IconKemet.webp';
 import LanguageSwitcher from "./LanguageSwitcher";
 import { useTranslation } from 'react-i18next';
 

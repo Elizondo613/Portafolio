@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link } from 'react-router-dom';
 import '../styles/Footer.css';
-import Logo from '../assets/LogoKemet.jpg';
+import Logo from '../assets/LogoKemet.webp';
 import { useTranslation } from 'react-i18next';
 import { KOFI_URL } from '../data/support';
 
